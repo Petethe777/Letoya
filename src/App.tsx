@@ -1,4 +1,4 @@
-import {useState} from 'react';
+import {useEffect, useState} from 'react';
 import {
   ARTWORKS,
   Artwork,
@@ -18,6 +18,25 @@ export default function App() {
   const [lightboxArtwork, setLightboxArtwork] = useState<Artwork | null>(null);
   const [selectedMedium, setSelectedMedium] = useState<CommissionMediumId>('ink-graphite');
   const [referencedArtwork, setReferencedArtwork] = useState<Artwork | null>(null);
+
+  useEffect(() => {
+    const canonicalUrl = `${window.location.origin}${window.location.pathname}`;
+    let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = canonicalUrl;
+
+    let ogUrl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
+    if (!ogUrl) {
+      ogUrl = document.createElement('meta');
+      ogUrl.setAttribute('property', 'og:url');
+      document.head.appendChild(ogUrl);
+    }
+    ogUrl.content = canonicalUrl;
+  }, []);
 
   const featuredWorks = ARTWORKS.filter((item) => item.featuredInHero);
 
