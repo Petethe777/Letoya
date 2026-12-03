@@ -1,0 +1,6 @@
+{
+  "name": "Letoya — Multidisciplinary Art & Commissions",
+  "description": "Digital portfolio and bespoke commission studio for Letoya, featuring pen and graphite drawings, canvas paintings, crochet fashion, and quilted textiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
