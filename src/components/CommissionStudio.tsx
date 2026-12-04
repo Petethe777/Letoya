@@ -323,7 +323,7 @@ export function CommissionStudio({
 
                 <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-zinc-800">
                   <a
-                    href={`mailto:hello@studiotoya.art?subject=${encodeURIComponent(
+                    href={`mailto:?subject=${encodeURIComponent(
                       `Commission Request ${submittedRequest.referenceCode} — ${submittedRequest.mediumTitle}`,
                     )}&body=${encodeURIComponent(buildBriefText(submittedRequest))}`}
                     className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#E11D48] hover:bg-[#BE123C] rounded-lg transition-colors"

@@ -120,7 +120,7 @@ export const ARTWORKS: Artwork[] = [
     dimensions: 'Made-to-measure cropped fit',
     craftTime: '28 hrs',
     year: '2025',
-    handle: '@thestudiotoya',
+    handle: '@xoletoya',
     aspectClass: 'aspect-square',
     parallaxSpeed: 26,
     imageSrc:
@@ -148,7 +148,7 @@ export const ARTWORKS: Artwork[] = [
     dimensions: '1520 × 2030 mm (Throw)',
     craftTime: '42 hrs',
     year: '2025',
-    handle: '@thestudiotoya',
+    handle: '@xoletoya',
     aspectClass: 'aspect-square',
     parallaxSpeed: -32,
     imageSrc: '/assets/aistudio/Aaanndd_thats_a_wrap__66b19afc.heic',
@@ -168,7 +168,7 @@ export const ARTWORKS: Artwork[] = [
     dimensions: 'Studio Lookbook Reference',
     craftTime: 'Pattern Planning',
     year: '2025',
-    handle: '@thestudiotoya',
+    handle: '@xoletoya',
     aspectClass: 'aspect-square',
     parallaxSpeed: 20,
     imageSrc:

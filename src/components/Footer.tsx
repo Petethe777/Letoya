@@ -7,7 +7,7 @@ export function Footer() {
         <div>
           <LetoyaLogo />
           <p className="text-xs text-zinc-400 mt-2">
-            Multidisciplinary Art &amp; Textile Studio · Durban, South Africa
+            Creative Freelancer &amp; Multidisciplinary Artist · Durban, South Africa
           </p>
         </div>
 
@@ -27,7 +27,7 @@ export function Footer() {
           <span className="text-zinc-600" aria-hidden="true">
             ·
           </span>
-          <span className="text-zinc-400">@xoletoya / @thestudiotoya</span>
+          <span className="text-zinc-400">@xoletoya</span>
         </div>
 
         <p className="text-xs text-zinc-500">
